@@ -1,0 +1,4 @@
+gymnasium[classic-control]
+pygame-ce
+stable-baselines3
+numpy
