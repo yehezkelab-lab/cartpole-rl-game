@@ -9,25 +9,16 @@ Reinforcement learning project on **CartPole-v1** using [Gymnasium](https://gymn
 
 ## Setup
 Create and activate a virtual environment, then install dependencies:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
+- Create virtual environment: `python -m venv .venv`
+- Activate environment: `.\.venv\Scripts\Activate.ps1`
+- Install requirements: `pip install -r requirements.txt`
 
 ## Usage
-
-| Mode | Command | Description |
-| :--- | :--- | :--- |
-| **Train** | `python cartpole_app.py train --timesteps 50000` | Train a `PPO` policy on `CartPole-v1` |
-| **AI Play** | `python cartpole_app.py play --episodes 5` | Watch the trained agent run for 5 episodes |
-| **Manual** | `python cartpole_app.py play --manual --episodes 3` | Control the cart manually with Left/Right arrow keys |
+- **Train:** `python cartpole_app.py train --timesteps 50000` — Train a `PPO` policy on `CartPole-v1`
+- **AI Play:** `python cartpole_app.py play --episodes 5` — Watch the trained agent run for 5 episodes
+- **Manual:** `python cartpole_app.py play --manual --episodes 3` — Control the cart manually with Left/Right arrow keys
 
 ## Project Structure
-```text
-cartpole-rl-game/
-├── cartpole_app.py    # CLI entry point (train, play, manual)
-├── requirements.txt   # Project dependencies
-└── README.md          # Documentation
-```
+- `cartpole_app.py` — CLI entry point for training, AI playback, and manual mode
+- `requirements.txt` — Project dependencies
+- `README.md` — Documentation
